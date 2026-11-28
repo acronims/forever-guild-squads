@@ -201,14 +201,15 @@ function S24(seed) {
   return { pass: pass(), checks, metrics: { tJoin, t: Math.round(sim.t), ...sim.stats } };
 }
 
-// S25 (2.1, docs/SPEC-v2.1.md AC7): a guild half on the published 2.0.0 (GSQ_REF_200, default the tag v2.0.0: Gm and
+// S25 (2.1, docs/SPEC-v2.1.md AC7): a guild half on the published 2.0.0 (GSQ_REF_200, default the commit of the tag
+// v2.0.0, by its hash: the tag is not on origin, so a fresh clone (the CI) only has the commit, as an ancestor; Gm and
 // Mb1) and half on the 2.1 (Mb2, and Mb3 who is an officer), WoW Forever, real signatures. Both talk PROTO 3: the
 // profiles, squads and the GM's settings cross in both directions; Mb1 (2.0.0) accepts an invitation to Mb2's squad
 // with the automatic profile (the 2.0.0 lets him) and the 2.1 clients count him a member; the Hall of fame converges
 // (same bucket hashes on the 4). Then review 2.0.1 H7: a closed race only the 2.1 knows (Skyborne) is put in the two
 // 2.1 clients; with a 2.1 officer it reaches the 2.0.0 and the 4 converge again; the Hall traffic (RO / RP messages)
 // after a round of reloads is measured against the same round before the closed race.
-const REF200 = process.env.GSQ_REF_200 || 'v2.0.0';
+const REF200 = process.env.GSQ_REF_200 || '9415c4ffe20d77a93202a955cee11749169d1696';   // = v2.0.0
 function S25(seed) {
   const sim = new Sim({ seed, forever: true });
   const { check, checks, pass } = checker();
