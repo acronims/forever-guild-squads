@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.1.0 — sin publicar — Tus datos de antes en «Nombre Apellido», «Sin perfil todavía» y carreras por raza / Your old data as «Name Surname», «No profile yet» and race races
+## 2.1.0 — 2026-11-28 — Tus datos de antes en «Nombre Apellido», «Sin perfil todavía» y carreras por raza / Your old data as «Name Surname», «No profile yet» and race races
 
 Incluye todo lo de la 2.0.1, que no llegó a publicarse. / Includes everything of 2.0.1, which was never published.
 
