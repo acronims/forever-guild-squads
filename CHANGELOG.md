@@ -32,6 +32,7 @@ Incluye todo lo de la 2.0.1, que no llegó a publicarse. / Includes everything o
   - Las razas de PNJ se reconocen porque nadie de la guild las tiene en su perfil: si un miembro usa un cliente modificado que firma una raza falsa en su perfil, abre esa carrera.
   - Las anulaciones de un grupo mixto (varios personajes sin squad) hechas con la 1.x siguen con los nombres viejos y sin efecto.
   - Si un miembro se va y años después entra otro con su mismo nombre de pila, este puede heredar los logros ya ganados que el cliente guardaba con el nombre viejo (solo en tu cliente; los niveles no, porque un personaje no baja de nivel).
+  - Lo mismo con una anulación del GM hecha con la 1.x a un personaje que ya no está en la guild: si más adelante entra otro miembro con ese nombre de pila, al entrar el GM se firma también para el miembro nuevo. Se ve en el Salón de la fama y el GM la quita desde ahí con «Revertir»; no vuelve.
   - Mientras quede alguien en la 2.0.0, una carrera cerrada de antes de la 2.0 que aún tiene sus observaciones (los niveles 60, por ejemplo) se queda como estaba guardada; la 2.0.0 la sigue viendo con algún nombre repetido.
 
 ### EN
@@ -62,6 +63,7 @@ Incluye todo lo de la 2.0.1, que no llegó a publicarse. / Includes everything o
   - NPC races are told apart because nobody in the guild has them in their profile: a member with a modified client that signs a fake race in his profile opens that race.
   - Annulments of a mixed group (several characters without a squad) made with 1.x keep the old names and still have no effect.
   - If a member leaves and much later someone with the same first name joins, he may inherit the achievements your client kept under the old name (only on your client; not the levels, since a character never loses levels).
+  - The same goes for a GM's annulment made with 1.x of a character who is no longer in the guild: if another member with that first name joins later, it is also signed for the new member when the GM logs in. It shows in the Hall of Fame and the GM removes it there with «Revert»; it does not come back.
   - While someone is on 2.0.0, a pre-2.0 closed race that still has its observations (level 60s, for example) stays as stored; 2.0.0 keeps showing it with some name twice.
 
 ## 2.0.0 — 2026-11-09 — Cada personaje es «Nombre Apellido» / Every character is «Name Surname»
